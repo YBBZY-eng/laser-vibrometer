@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "windows-x64",
+      "displayName": "Lidar Qt / Windows x64",
+      "generator": "Visual Studio 18 2026",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build-qt611"
+    }
+  ],
+  "buildPresets": [
+    {"name": "release", "configurePreset": "windows-x64", "configuration": "Release"},
+    {"name": "debug", "configurePreset": "windows-x64", "configuration": "Debug"}
+  ]
+}

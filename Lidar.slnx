@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lidar/Lidar.vcxproj" Id="53075b36-503b-41c8-8a8c-f84eea457cfc" />
+</Solution>

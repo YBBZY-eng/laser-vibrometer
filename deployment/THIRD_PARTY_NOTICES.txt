@@ -1,0 +1,32 @@
+Lidar Studio 1.0.0 — third-party components
+
+Qt 6.11.2 is dynamically linked. Copyright (C) The Qt Company Ltd. and other contributors.
+Qt modules used/distributed: Qt Core, Gui, Widgets; Network and Svg via deployed plugins;
+Qt image format plugins and translations. No Qt Charts or SerialPort is used.
+The accompanying licenses/ directories include upstream license texts and SBOMs,
+including third-party copyright and source revision information.
+Qt libraries may be replaced by compatible rebuilt shared libraries. Reverse engineering
+for debugging modifications to the LGPL-covered libraries is not prohibited by this notice.
+
+Qt source repositories:
+https://code.qt.io/cgit/qt/qtbase.git/
+https://code.qt.io/cgit/qt/qtsvg.git/
+https://code.qt.io/cgit/qt/qtimageformats.git/
+https://code.qt.io/cgit/qt/qttranslations.git/
+Use the exact PackageDownloadLocation/commit in the included .spdx files for version 6.11.2.
+Matching Qt module sources, including third-party sources and CMake build files, are
+included in licenses/Qt-6.11.2-corresponding-source.zip. These are license materials,
+not runtime dependencies. The included SBOM records upstream build configuration.
+Qt DLLs are used unmodified as supplied by the installed Qt SDK.
+
+Microsoft Visual C++ Redistributable x64 14.51.36247.0:
+The unmodified Microsoft-signed installer is embedded in Setup.
+Its own Microsoft license applies. It is installed only if a sufficient x64 runtime
+is not detected. Uninstalling Lidar Studio does not remove shared Microsoft runtimes.
+
+OSP: osp_lidar_net.dll is the vendor binary linked by this project, copied without modification.
+The SDK folder did not contain a redistribution license. On 2026-10-20 the application
+owner explicitly confirmed existing vendor authorization to redistribute this DLL.
+Vendor license terms continue to apply; this notice does not grant additional rights.
+
+The installer does not change network adapter addresses or Windows Firewall rules.
